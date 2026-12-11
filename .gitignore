@@ -1,0 +1,7 @@
+build/
+build_*/
+.venv/
+.vscode/
+*.elf
+*.hex
+*.bin
